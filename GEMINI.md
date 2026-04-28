@@ -42,3 +42,17 @@ Voici les piliers du projet à développer :
 
 ---
 *Document mis à jour par Gemini Code Assist.*
+
+
+
+
+
+# Projet : Gestion de Clinique Médicale
+
+## 0. Informations de Collaboration (GitHub)
+*   **Repository :** `clinic-management-system-django`
+*   **Description :** ERP médical avec Backend Django, Frontend Web et Mobile (Flutter).
+*   **Main Branch :** `main` (ou `master`)
+
+## 1. Présentation du Projet
+L'objectif est de concevoir et développer une application complète pour la gestion administrative et médicale d'une clinique. L'outil doit permettre de gérer le parcours patient, de la prise de rendez-vous jusqu'au suivi médical et à la facturation.
